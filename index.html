@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="theme-color" content="#111">
+<title>Hue Hopper</title>
+<link rel="icon" href='data:image/svg+xml,
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<rect width="100" height="100" fill="white"/>
+<rect x="20" y="20" width="60" height="60" fill="black"/>
+</svg>'>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div id="hud">
+      Score: <span id="score">0</span>
+      Best: <span id="best">0</span>
+    </div>
+    <div id="timerBar">
+      <div id="timerFill"></div>
+    </div>
+    <div id="rewardBar">
+      <div id="rewardFill"></div>
+    </div>
+    <div id="audioControls">
+      <button id="musicBtn">🎵</button>
+      <button id="sfxBtn">🔊</button>
+    </div>
+  </header>
+
+<main>
+  <div id="player"></div>
+  <div id="game"></div>
+</main>
+
+<p id="instructions"></p>
+<i>Don't land on same color</i>
+
+<div id="gameOverScreen">
+  <h1 style="margin-bottom: 0%;">GAME OVER</h1>
+  <i id="gameOverReason"></i>
+  <p id="finalScore"></p>
+  <p>Click to restart</p>
+</div>
+<script src="game.js"></script>
+
+</body>
+</html>
